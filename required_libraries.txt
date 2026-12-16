@@ -1,0 +1,9 @@
+pandas
+matplotlib
+seaborn
+dotenv
+yfinance
+vaderSentiment
+requests
+statsmodels
+openpyxl
